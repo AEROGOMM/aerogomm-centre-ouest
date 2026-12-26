@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aerogomm.github.io/aerogomm-centre-ouest/sitemap.xml
+Sitemap: https://www.aerocentreouest.fr/sitemap.xml
